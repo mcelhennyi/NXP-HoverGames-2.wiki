@@ -99,7 +99,7 @@ As you can see this is configured with `0` so it will actually build an Agent no
 ![](https://github.com/mcelhennyi/NXP-HoverGames-2/blob/master/wiki_assets/clion-cmake-reset.png)
 
 #### Build the Project
-![](https://github.com/mcelhennyi/NXP-HoverGames-2/blob/master/wiki_assets/clion-build.png)
+![](https://github.com/mcelhennyi/NXP-HoverGames-2/blob/master/wiki_assets/clion_build.png)
 
 Once the build completes, we can copy out the executable for manual execution. 
 1. In the bash prompt execute the following: `cd ~/ && cp ~/hovergames2/code/bin/HoverGames2 ./`.
