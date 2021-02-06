@@ -55,5 +55,20 @@ Now we can setup clion to build the agent.
 Now that we have a built project, either copy out the executable (with a name change so it doesnt override the base station executable) or simply press the debug/run icon in the upper right hand corner. 
 
 ## The Controller
-Lastly 
+Lastly we want to run a version of the controller. We have several versions, as listed below:
+- manual_controller.py - a CLI interface that allows the user to send position commands to the drone manually typed in.
+- User-emulated controller - a arrow interface that runs the full scene simulation and allows a user to directly control the position of the Agent with arrow key commands
+- Rule based controller - The full scene simulation with a rule based controller (fully autonomous)
+- Reinforcement Learning Controller - The full scene simulation running a trained RL model to decide where the Agent should move to (fully autonomous).
+
+The below sections will describe how to setup and use each controller listed above.
+
+
+### Manual Controller - CLI
+Like mentioned above, this controller directly exercises the python controller interface by allowing the user to set a position command, and then turn on the repetitive sending of said command to the Agent via the base station.
+
+
+
+
+
 
