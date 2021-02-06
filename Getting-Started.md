@@ -106,5 +106,13 @@ Once the build completes, we can copy out the executable for manual execution.
 2. Now we can execute the base station with the following command: `cd ~/ && ./HoverGames2`.
 
 ### The Agent
-Now we can 
+Now we can setup clion to build the agent. 
+
+1. Simply change the #define from `#define BASE_MODE 1` to `#define BASE_MODE 0`.
+2. Build the project, like we did above.
+
+Now that we have a built project, either copy out the executable (with a name change so it doesnt override the base station executable) or simply press the debug/run icon in the upper right hand corner. 
+
+### The Controller
+Lastly 
 
