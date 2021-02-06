@@ -65,25 +65,35 @@ Lastly we want to run a version of the controller. We have several versions, as 
 
 The below sections will describe how to setup and use each controller listed above.
 
-
 ### Manual Controller - CLI
 Like mentioned above, this controller directly exercises the python controller interface by allowing the user to set a position command, and then turn on the repetitive sending of said command to the Agent via the base station.
 
 The easiest way to execute this version of the Controller is to use Clion and execute the python code within Clion.
 
-Note: This cannot be ran until the base station is running.
+Note: This cannot be ran until the base station and Agent are running.
 
 1. In Clion, open the folder structure to `/home/user/hovergames2/code/src/system/controller/python`.
 2. Open the file `manual_controller.py`.
 3. Right click on the code, and select run.
 
+Once the code is running you should be met with a input prompt: `Enter a command:`. At this point you are ready to get started, try typing `help` and hit enter to see a list of commands. Below I will show how to get the base case going:
+
+1. In the program CLI prompt, type `connect`. After a second or so it should connect to the base station and display some information like node ID.
+2. Now type `pos <agent id> <x> <y> <z>` and hit enter. This will set the position command that will be sent in the next step.
+3. Now we want to turn on a position thread to send a position to the drone, type `pos start` and hit enter. 
+4. Navigate to your running Agent an observe the drone take off and fly to the set point (minus an offset for the base station to drone offset found in the `BaseStation.cpp` code).
+5. Now try and send a new position, simply type in the CLI prompt `pos <agent id> <different x> <different y> <different z>` and press enter. The drone should immediately change its set point and fly to the new location.
+6. Now we are done and can type `shutdown` to stop sending position commands, and allow the drone to return to launch. 
+
+After 2 seconds of `shutdown` being executed, the Agent should begin to return to launch for its landing sequence. 
+
+At this point the entire system (minus the AI) has been exercised. See the below sections to exercise the AI components. 
+
 ### User Emulated Controller
 <TODO: Adam>
 
-
 ### Rule Based Controller
 <TODO: Adam>
-
 
 ### Reinforcement Learning Controller
 <TODO: Adam>
