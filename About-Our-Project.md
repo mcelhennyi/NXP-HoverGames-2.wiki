@@ -6,3 +6,12 @@ As we have seen with COVID-19, food shortages are a real threat during a pandemi
 
 ## Our Solution
 Our solution consists of three parts: a base station, a controller and the herding drone. The base station will connect the controller to the drone. Controller will have a camera for sensing wild animal(s) in a field, and will control where the drone is told to go. The drone will also carry a camera and receive commands from the ground station. The controller via the base station will command the drone(s) to travel to certain areas in order to herd away wild animals. This solution will easily scale for multi-agent coordinated control of multiple drones to more effectively cover larger keep out zones.
+
+## Our Journey
+We began this project back on July 30, 2020 with our Hardware submission. Once we were notified of winning the hardware idea submission we immediately purchased the drone kit and the navq board. Upon reception of the kit I was fast at work to get the drone built and the navq configured. Meanwhile Adam and I were conversing on the best Architecture choice for our project. Once we settled on one, we split the work up. Adam would be working on the RL and CNN for the drone movement and animal sensing, respectively.  
+
+Once the drone was built I took it out in my back yard for a test flight. It was not very stable in position hold mode so I decided to add a OpticalFlow-Lidar combo for better relative positioning. This, unfortunately, was not good enough, the drone was still not positionally stable. At this point, we decided to work fully in simulation due to the danger of flying such an unstable drone in a tight space and since the competition says its not required to fly to compete.
+
+Over the past few months we have been developing in parallel. Adam would develop the RL and CNN related python code, and I would build out the onboard C++ Agent code, the base station (router) code, and the python interface for Adam's controller code.
+
+
