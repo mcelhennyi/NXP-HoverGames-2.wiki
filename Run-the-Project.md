@@ -49,6 +49,8 @@ Once the build completes, we can copy out the executable for manual execution.
 ## The Agent
 Now we can setup clion to build the agent. 
 
+Note: This cannot be ran until the base station is running.  
+
 1. Simply change the #define from `#define BASE_MODE 1` to `#define BASE_MODE 0`.
 2. Build the project, like we did above.
 
@@ -66,6 +68,15 @@ The below sections will describe how to setup and use each controller listed abo
 
 ### Manual Controller - CLI
 Like mentioned above, this controller directly exercises the python controller interface by allowing the user to set a position command, and then turn on the repetitive sending of said command to the Agent via the base station.
+
+The easiest way to execute this version of the Controller is to use Clion and execute the python code within Clion.
+
+Note: This cannot be ran until the base station is running.
+
+1. In Clion, open the folder structure to `/home/user/hovergames2/code/src/system/controller/python`.
+2. Open the file `manual_controller.py`.
+3. Right click on the code, and select run.
+
 
 
 
