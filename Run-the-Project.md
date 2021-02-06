@@ -77,9 +77,15 @@ Note: This cannot be ran until the base station is running.
 2. Open the file `manual_controller.py`.
 3. Right click on the code, and select run.
 
+### User Emulated Controller
+<TODO: Adam>
 
 
+### Rule Based Controller
+<TODO: Adam>
 
 
+### Reinforcement Learning Controller
+<TODO: Adam>
 
 
