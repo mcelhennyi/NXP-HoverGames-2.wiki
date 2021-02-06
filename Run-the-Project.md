@@ -11,6 +11,8 @@ Back in the powershell we need to open a dedicated window for the mavlink-router
 
 At this point the mavlink router is running. QGround control and the agent (once the sitl is turned on below) will be able to connect to the autopilot. Note that the router can some times crash when disconnects occur, just simply run the 4th command above again.
 
+Note: Its possible to configure mavlink router with a configuration file. We are not doing that here, so you may see an error. Ignore that error.
+
 ## Spin up PX4 Sitl
 Like the container, the first time this command is ran it can take a while. However subsequent executions should be quick.
 
