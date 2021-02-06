@@ -12,6 +12,6 @@ We began this project back on July 30, 2020 with our Hardware submission. Once w
 
 Once the drone was built I took it out in my back yard for a test flight. It was not very stable in position hold mode so I decided to add a OpticalFlow-Lidar combo for better relative positioning. This, unfortunately, was not good enough, the drone was still not positionally stable. At this point, we decided to work fully in simulation due to the danger of flying such an unstable drone in a tight space and since the competition says its not required to fly to compete.
 
-Over the past few months we have been developing in parallel. Adam would develop the RL and CNN related python code, and I would build out the onboard C++ Agent code, the base station (router) code, and the python interface for Adam's controller code.
+Over the past few months we have been developing in parallel. Adam would develop the RL and CNN related python code, and I would build out the onboard C++ Agent code, the base station (router) code, and the python interface for Adam's controller code. Finally in the last few weeks we began integrating our two pieces. Since we were aligned from day one with the same architecture in mind, it has made the integration process very smooth. Additionally the use of docker for the development environment makes it a breeze (as you will see if you try and run this) to get the project up and running on eachothers systems.
 
 
