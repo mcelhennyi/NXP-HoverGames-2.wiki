@@ -38,3 +38,24 @@ Below is a screenshot of the required commands:
 3. Then we need to navigate to the project we cloned above: `cd <disk letter>:\absolute\path\to\project\docker`
 4. Finally we can run the command to launch the container: `.\run_dev.sh <disk letter>:\absolute\path\to\project`
 
+## Clion Setup
+Before we can actually execute the code, you may first want to setup Clion so you can develope/build/debug in the IDE.
+
+Once you have executed the run command in the previous section, you should have a git-bash window open up similar to this:
+![](https://github.com/mcelhennyi/NXP-HoverGames-2/blob/master/wiki_assets/development-bash.png)
+
+At this point we can Un-tar the clion, setup the bashrc for our alias, and launch Clion. All commands below are to be ran within the git-bash (aka the container).
+
+### Untar CLion
+1. Change to the hovergames2/docker directory: `cd hovergames2/docker`
+2. Untar the clion: `tar -xf CLion-<version number>.tar.gz` 
+
+### Edit the Alias
+1. vi ~/.bashrc
+2. Navigate to the bottom (page-down)  
+3. Modify the line `alias clion="/home/user/hovergames2/docker/clion-2020.2.3/bin/clion.sh"` to match what ever version your clion was that you downloaded.
+4. Exit vi and same the update `:wq <press enter>`
+5. Lastly `source ~;/.bashrc` to make the changes take effect. Note that any time the  container is re-built this modification will need to be made to use the alias. Alternatively you can update the dockerfile directly, which will cause a long rebuild.
+
+
+
