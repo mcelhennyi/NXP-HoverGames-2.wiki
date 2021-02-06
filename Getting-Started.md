@@ -65,4 +65,17 @@ Back in the powershell we need to open a dedicated window for the mavlink-router
 
 1. In powershell, run `.\run_dev.sh <path to repo-root>`.
 2. In the new git-bash window execute the rest of the commands.
-3. Execute `mavlink-routerd -e  <docker host address>:14550 127.0.0.1:14550`
+3. Find the docker host IP address: `getent hosts host.docker.internal | awk '{ print $1 }'`
+4. Execute `mavlink-routerd -e  <docker host ip address>:14550 127.0.0.1:14550`
+
+At this point the mavlink router is running. QGround control and the agent (once the sitl is turned on below) will be able to connect to the autopilot. Note that the router can some times crash when disconnects occur, just simply run the 4th command above again.
+
+### Spin up PX4 Sitl
+Like the container, the first time this command is ran it can take a while. However subsequent executions should be quick.
+
+1. Navigate to the PX4 repo, which is downloaded by default in the docker build process, via: `cd ~/px4`
+2. Next execute the sitl, this can be ran in headless mode as well: `make px4_sitl gazebo_iris_opt_flow` or `HEADLESS=1 make px4_sitl gazebo_iris_opt_flow`
+
+Now we have the mavlink-router and the sitl running. Next we can begin to setup our code base and get it connected to this system as well!
+
+### Run 
