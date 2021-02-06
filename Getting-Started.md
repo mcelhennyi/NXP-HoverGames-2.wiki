@@ -13,4 +13,11 @@ The following list will need to be downloaded/installed on the host OS.
   
 For Clion, I have a bashrc entry that allows for the user to download the tarball for clion, place it in the docker directory in this project, and then untar the the file within the container once built (below) and begin to use it by simply launching the alias `clion&` in the git bash window that opens when the development script is executed.
 
-# 
+# Downloading and Preparing the Project
+This section will show how to utilize the aforementioned tools to get the project running.
+
+## Clone Our Repo
+1. Navigate to a directory where you would like to store our project on your system, for this write-up's use we will call that the `project-root` directory.
+2. In the `project-root` open a git bash 
+![](https://github.com/mcelhennyi/NXP-HoverGames-2/blob/master/wiki_assets/gitbash.png)
+3. Then run the following command: `git clone https://github.com/mcelhennyi/NXP-HoverGames-2.git`
