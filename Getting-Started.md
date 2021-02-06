@@ -6,4 +6,11 @@ Note that this install guide is primarily setup to work on windows. We developed
 # Installs and Dependencies
 The following list will need to be downloaded/installed on the host OS.
 1. XMing - x server for windows
-2. 
+2. Clion - or some sort of IDE for C++. (more information below)
+3. Docker for windows
+4. QGround Control
+5. Git bash for windows  
+  
+For Clion, I have a bashrc entry that allows for the user to download the tarball for clion, place it in the docker directory in this project, and then untar the the file within the container once built (below) and begin to use it by simply launching the alias `clion&` in the git bash window that opens when the development script is executed.
+
+# 
