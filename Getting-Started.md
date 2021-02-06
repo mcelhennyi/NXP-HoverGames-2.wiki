@@ -26,6 +26,8 @@ This section will show how to utilize the aforementioned tools to get the projec
 ## Run the Dev Container
 Here we will execute the docker commands to run the developement container found in the `docker` directory of the project. Docker is a great tool for creating a OS level configuration (packages, software, etc) in a reproduceable way. This means that (barring any docker or host specific restrictions) your system should be able to run our project with relative ease.  
 
+Note that when the final command is ran, it will take a good bit (30 mins) to build the docker file. This is due to several items being built in the container build process. The good thing is, this is only true on the first execution (or any execution after a change to the dockerfile).  
+
 First we need to open a powershell and navigate to our docker directory. Note that if you chose a drive other than your C:// drive you will need to change powershell to the correct drive first before navigating. Below will include this step, simply skip if this does not apply to your situation.
 
 Below is a screenshot of the required commands:
