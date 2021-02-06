@@ -19,7 +19,7 @@ This section will show how to utilize the aforementioned tools to get the projec
 ## Clone Our Repo
 1. Navigate to a directory where you would like to store our project on your system, for this write-up's use we will call that the `project-root` directory.
 2. In the `project-root` open a git bash 
-![](https://github.com/mcelhennyi/NXP-HoverGames-2/blob/master/wiki_assets/gitbash.png)
+![](https://github.com/mcelhennyi/NXP-HoverGames-2/blob/master/wiki_assets/gitbash-2.png)
 3. Then run the following command: `git clone https://github.com/mcelhennyi/NXP-HoverGames-2.git`
 4. TODO: Submodules????
 
