@@ -73,9 +73,36 @@ At this point the mavlink router is running. QGround control and the agent (once
 ### Spin up PX4 Sitl
 Like the container, the first time this command is ran it can take a while. However subsequent executions should be quick.
 
-1. Navigate to the PX4 repo, which is downloaded by default in the docker build process, via: `cd ~/px4`
-2. Next execute the sitl, this can be ran in headless mode as well: `make px4_sitl gazebo_iris_opt_flow` or `HEADLESS=1 make px4_sitl gazebo_iris_opt_flow`
+1. Open a new bash window. See the mavlink-router setup for instructions on opening a new bash prompt.
+2. Navigate to the PX4 repo, which is downloaded by default in the docker build process, via: `cd ~/px4`
+3. Next execute the sitl, this can be ran in headless mode as well: `make px4_sitl gazebo_iris_opt_flow` or `HEADLESS=1 make px4_sitl gazebo_iris_opt_flow`
 
 Now we have the mavlink-router and the sitl running. Next we can begin to setup our code base and get it connected to this system as well!
 
-### Run 
+## Build and Run Our Project Components
+Our system is made up of 3 component types: Agent(s), a Base Station, and Controller(s). We must first turn on the base station before any other components can be started. 
+
+### The Base Staion
+This section will describe building a base station node. 
+
+1. Open a new bash window. See the mavlink-router setup for instructions on opening a new bash prompt.
+2. Open clion `clion&`.
+
+Now we can modify the project source to prepare for a Base station build. 
+
+At the top of the `main.cpp` we have a #define called `BASE_MODE` this, when set to 1, will configure the project to build a base station executable. See below:  
+![](https://github.com/mcelhennyi/NXP-HoverGames-2/blob/master/wiki_assets/clion-main.png)
+
+As you can see this is configured with `0` so it will actually build an Agent node. Change to 1 and build, you may also need to reset/run the cmake first. These a re shown below:  
+
+#### Run Cmake
+![](https://github.com/mcelhennyi/NXP-HoverGames-2/blob/master/wiki_assets/clion-cmake-reset.png)
+
+#### Build the Project
+![](https://github.com/mcelhennyi/NXP-HoverGames-2/blob/master/wiki_assets/clion-build.png)
+
+Once the build completes, we can copy out the executable for manual execution. 
+1. In the bash prompt execute the following: `cd ~/ && cp ~/hovergames2/code/bin/HoverGames2 ./`.
+2. Now we can execute the base station with the following command: `cd ~/ && ./HoverGames2`.
+
+
