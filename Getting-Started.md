@@ -55,7 +55,7 @@ At this point we can Un-tar the clion, setup the bashrc for our alias, and launc
 2. Navigate to the bottom (page-down)  
 3. Modify the line `alias clion="/home/user/hovergames2/docker/clion-2020.2.3/bin/clion.sh"` to match what ever version your clion was that you downloaded.
 4. Exit vi and same the update `:wq <press enter>`
-5. Lastly `source ~;/.bashrc` to make the changes take effect. Note that any time the  container is re-built this modification will need to be made to use the alias. Alternatively you can update the dockerfile directly, which will cause a long rebuild.
+5. Lastly `source ~/.bashrc` to make the changes take effect. Note that any time the  container is re-built this modification will need to be made to use the alias. Alternatively you can update the dockerfile directly, which will cause a long rebuild.
 
-
-
+## Run the System Requirments
+This setup relies on a few things, due to the docker networking constraints on windows we need to setup a `mavlink-router` to help route the mavlink messages to and from the drone to the ground station and the agent code. Additionally we are going to setup for SITL mode, so this means launching a PX4 SITL. Lastly  
