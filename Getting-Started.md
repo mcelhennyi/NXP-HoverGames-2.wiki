@@ -21,3 +21,18 @@ This section will show how to utilize the aforementioned tools to get the projec
 2. In the `project-root` open a git bash 
 ![](https://github.com/mcelhennyi/NXP-HoverGames-2/blob/master/wiki_assets/gitbash.png)
 3. Then run the following command: `git clone https://github.com/mcelhennyi/NXP-HoverGames-2.git`
+4. TODO: Submodules????
+
+## Run the Dev Container
+Here we will execute the docker commands to run the developement container found in the `docker` directory of the project. Docker is a great tool for creating a OS level configuration (packages, software, etc) in a reproduceable way. This means that (barring any docker or host specific restrictions) your system should be able to run our project with relative ease.  
+
+First we need to open a powershell and navigate to our docker directory. Note that if you chose a drive other than your C:// drive you will need to change powershell to the correct drive first before navigating. Below will include this step, simply skip if this does not apply to your situation.
+
+Below is a screenshot of the required commands:
+![](https://github.com/mcelhennyi/NXP-HoverGames-2/blob/master/wiki_assets/powershell_commands.png)
+
+1. First we need to open a powershell.
+2. Then navigate to the correct disk with the `<disk letter>:` command.
+3. Then we need to navigate to the project we cloned above: `cd <disk letter>:\absolute\path\to\project\docker`
+4. Finally we can run the command to launch the container: `.\run_dev.sh <disk letter>:\absolute\path\to\project`
+
