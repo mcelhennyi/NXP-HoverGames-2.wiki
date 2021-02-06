@@ -57,8 +57,12 @@ At this point we can Un-tar the clion, setup the bashrc for our alias, and launc
 4. Exit vi and same the update `:wq <press enter>`
 5. Lastly `source ~/.bashrc` to make the changes take effect. Note that any time the  container is re-built this modification will need to be made to use the alias. Alternatively you can update the dockerfile directly, which will cause a long rebuild.
 
-## Run the System Requirments
+## Run the System Requirements
 This setup relies on a few things, due to the docker networking constraints on windows we need to setup a `mavlink-router` to help route the mavlink messages to and from the drone to the ground station and the agent code. Additionally we are going to setup for SITL mode, so this means launching a PX4 SITL. Lastly we will need to have the base station running standalone (or the agent) depending on which one is to be debugged in Clion. These steps are shown below. Order does matter.
 
 ### Spin up mavlink-router
-Back in the powershell we need to open a dedicated window for the mavlink-router executable, to do this simply run the previously used command `
+Back in the powershell we need to open a dedicated window for the mavlink-router executable. This will not create a new container, but rather will give you a new bash-prompt into the already created container.
+
+1. In powershell, run `.\run_dev.sh <path to repo-root>`.
+2. In the new git-bash window execute the rest of the commands.
+3. Execute `mavlink-routerd -e  <docker host address>:14550 127.0.0.1:14550`
