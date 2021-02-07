@@ -5,7 +5,7 @@ Below show the components of our system, roughly diagramed out to show what each
 This diagram shows all three components of our system.  
 
 
-![](https://github.com/mcelhennyi/NXP-HoverGames-2/blob/master/wiki_assets/Architecture-High%0Level.png)
+![](https://github.com/mcelhennyi/NXP-HoverGames-2/blob/master/wiki_assets/Architecture-High%20Level.png)
 
 ## Agent
 This shows the agent process. The agent is the onboard computer (NAVQ) based code that talks directly to the autopilot.  
