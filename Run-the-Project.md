@@ -44,6 +44,7 @@ As you can see this is configured with `0` so it will actually build an Agent no
 
 ### Build the Project
 Click the green hammer to build.
+
 ![](https://github.com/mcelhennyi/NXP-HoverGames-2/blob/master/wiki_assets/clion_build.png)
 
 Once the build completes, we can copy out the executable for manual execution. 
