@@ -30,3 +30,7 @@ This shows the base station loops that run in the base station.
 
 
 ![](https://github.com/mcelhennyi/NXP-HoverGames-2/blob/master/wiki_assets/Architecture-Base%20Station.png)
+
+
+# Next Step
+Want to give it a go?!?! Checkout how to get your system configured to run our project at our [Install Dependencies](https://github.com/mcelhennyi/NXP-HoverGames-2/wiki/Install-Dependencies) page!
