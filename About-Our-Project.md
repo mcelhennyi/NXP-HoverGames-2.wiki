@@ -7,6 +7,9 @@ As we have seen with COVID-19, food shortages are a real threat during a pandemi
 ## Our Solution
 Our solution consists of three parts: a base station, a controller and the herding drone. The base station will connect the controller to the drone. Controller will have a camera for sensing wild animal(s) in a field, and will control where the drone is told to go. The drone will also carry a camera and receive commands from the ground station. The controller via the base station will command the drone(s) to travel to certain areas in order to herd away wild animals. This solution will easily scale for multi-agent coordinated control of multiple drones to more effectively cover larger keep out zones.
 
+### Novelty of Our Solution
+Our solution applies reinforcement learning in the real world via drones. This implementation is not found very commonly in real world applications due to the complexity of a reinforcement learning problem. However we were able to reduce the complexity of our problem with constraints on our system. This means that we are able to train our RL model much faster that if it were more complex (more dimensions, input data, etc). Additionally, the use of drone to protect crops has not broke into the main stream just yet. Most farmers and ranchers use drone for crop fertilizing and photogrammetry. However our system adds one more capability to the current capabilities that drones have.
+
 ## Our Journey
 We began this project back on July 30, 2020 with our Hardware submission. Once we were notified of winning the hardware idea submission we immediately purchased the drone kit and the navq board. Upon reception of the kit I was fast at work to get the drone built and the navq configured. Meanwhile Adam and I were conversing on the best Architecture choice for our project. Once we settled on one, we split the work up. Adam would be working on the RL and CNN for the drone movement and animal sensing, respectively.  
 
