@@ -12,6 +12,16 @@ We began this project back on July 30, 2020 with our Hardware submission. Once w
 
 Once the drone was built I took it out in my back yard for a test flight. It was not very stable in position hold mode so I decided to add a OpticalFlow-Lidar combo for better relative positioning. This, unfortunately, was not good enough, the drone was still not positionally stable. At this point, we decided to work fully in simulation due to the danger of flying such an unstable drone in a tight space and since the competition says its not required to fly to compete.
 
-Over the past few months we have been developing in parallel. Adam would develop the RL and CNN related python code, and I would build out the onboard C++ Agent code, the base station (router) code, and the python interface for Adam's controller code. Finally in the last few weeks we began integrating our two pieces. Since we were aligned from day one with the same architecture in mind, it has made the integration process very smooth. Additionally the use of docker for the development environment makes it a breeze (as you will see if you try and run this) to get the project up and running on eachothers systems.
+Over the past few months we have been developing in parallel. Adam would develop the RL and CNN related python code, and I would build out the onboard C++ Agent code, the base station (router) code, and the python interface for Adam's controller code. Finally in the last few weeks we began integrating our two pieces. Since we were aligned from day one with the same architecture in mind, it has made the integration process very smooth. Additionally the use of docker for the development environment makes it a breeze (as you will see if you try and run this) to get the project up and running on each others systems.
+
+Our goal in the near term would be to put this setup out in a field, on a ranch, and test the ability and effectiveness of the system. However a couple things would need to be modified/fixed/added before that can happen. 
+
+## Future Goals
+
+### Building a Base Station and Controller Stand
+Deploying to the real world would mean creating a stand for our base station and controller to run on, with some sort of compute like a jetson Nano. It would need to be water tight, and have the ability to scan the field. Additionally we would either need to use stereo vision for depth estimates or use monocular depth via a calibration process. 
+
+### Improve Position Hold Mode
+As mentioned above, our drone is not as stable as it should be. With the new flow and lidar sensor it has the ability to hold position very accurately with little deviation. We need to investigate why the drone is unstable and either tune or fix any issues that we may find with the hardware configuration or software configuration.
 
 
