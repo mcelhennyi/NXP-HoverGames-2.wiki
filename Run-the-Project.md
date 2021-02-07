@@ -100,4 +100,8 @@ At this point the entire system (minus the AI) has been exercised. See the below
 ### Reinforcement Learning Controller
 <TODO: Adam>
 
+# Common Issues and Solutions
+
+Issue: PX4 Sitl reports no local position and/or the drone repeatedly tries to takeoff and doesnt make it to full altitude (2m) before failsafe going into effect and the drone lands.  
+Solution: Restart Sitl, Agent, Controller and base station.
 
