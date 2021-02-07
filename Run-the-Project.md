@@ -29,7 +29,8 @@ Our system is made up of 3 component types: Agent(s), a Base Station, and Contro
 This section will describe building a base station node. 
 
 1. Open a new bash window. See the mavlink-router setup for instructions on opening a new bash prompt.
-2. Open clion `clion&`.
+2. Update submodules `git submodule update --init --recursive`
+3. Open clion `clion&`.
 
 Now we can modify the project source to prepare for a Base station build. 
 
