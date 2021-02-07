@@ -28,3 +28,5 @@ As mentioned above, our drone is not as stable as it should be. With the new flo
 In addition to the stability issues mentioned above, we would like to extend our system to have a different or additional suite of hardware. We would like to add IR cameras or thermal cameras for night time use. Another great addition would be a charging base for the drone, so when it returns to home from the mission it can land on the charger and begin to charge and prepare for its next mission.
 
 
+# Next Step
+Now that you have learned what are making and why, checkout our [System Architecture](https://github.com/mcelhennyi/NXP-HoverGames-2/wiki/System-Architecture) next!
