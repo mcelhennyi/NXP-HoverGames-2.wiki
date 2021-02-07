@@ -24,4 +24,7 @@ Deploying to the real world would mean creating a stand for our base station and
 ### Improve Position Hold Mode
 As mentioned above, our drone is not as stable as it should be. With the new flow and lidar sensor it has the ability to hold position very accurately with little deviation. We need to investigate why the drone is unstable and either tune or fix any issues that we may find with the hardware configuration or software configuration.
 
+### Hardware Improvements and Additions
+In addition to the stability issues mentioned above, we would like to extend our system to have a different or additional suite of hardware. We would like to add IR cameras or thermal cameras for night time use. Another great addition would be a charging base for the drone, so when it returns to home from the mission it can land on the charger and begin to charge and prepare for its next mission.
+
 
