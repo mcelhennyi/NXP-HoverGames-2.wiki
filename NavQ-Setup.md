@@ -18,9 +18,13 @@ Then run the linux dev script:
 ` ./run_dev_linux.sh ~/path/to/git/repo/`  
 
 
-sudo update-alternatives --install /usr/bin/python3 python3 /usr/bin/python3.6 1
-sudo -E add-apt-repository -y ppa:george-edison55/cmake-3.14
-sudo -E apt-get update
-sudo apt-get install cmake
 
+
+pip install cmake
+rm cmake
+ln user/.local/.../cmake to usr/bin/cmake
+
+re link mavsdk file in project
+
+run cmake . in project home
 
