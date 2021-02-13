@@ -18,6 +18,6 @@ Then run the linux dev script:
 ` ./run_dev_linux.sh ~/path/to/git/repo/`  
 
 
-sudo apt-get install python3-apt
+sudo apt-get install python3-apt --reinstall
 
 
