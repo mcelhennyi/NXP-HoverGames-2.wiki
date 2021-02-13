@@ -1,4 +1,10 @@
 # Install Dependencies
+Make sure the navq is turned on, and on your network.  
+
+If you are connecting from windows, make sure to enable x-server forwarding:
+
+TODO
+
 
 ## Docker
 You will need to follow the install instructions [here](https://docs.docker.com/engine/install/ubuntu/) for the arm64 install of docker.
