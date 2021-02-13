@@ -26,6 +26,8 @@ ln user/.local/.../cmake to usr/bin/cmake
 
 re link mavsdk file in project
 
-`mkdir -p /home/user/hovergames2/code/cmake-build-debug`
-run cmake . in project home `cmake -DCMAKE_BUILD_TYPE=Debug -G "CodeBlocks - Unix Makefiles" /home/user/hovergames2/code`
+`mkdir -p /home/user/hovergames2/code/cmake-build-debug`  
+run cmake . in project home `cmake -DCMAKE_BUILD_TYPE=Debug -G "CodeBlocks - Unix Makefiles" /home/user/hovergames2/code`  
+Sometimes the above fails for jsoncpp in mavsdk, recmake after cleaning up mavsdk `cd ~/thirdparty/mavsdk && rm -rf * && git reset --hard && git submodule update --init --recursive`
+
 build `cmake --build /home/user/hovergames2/code/cmake-build-debug --target HoverGames2 -- -j 4`
