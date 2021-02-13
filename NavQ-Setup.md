@@ -2,7 +2,8 @@
 Make sure the navq is turned on, and on your network.  
 
 If you are connecting from windows, make sure to enable x-server forwarding:
-![](https://github.com/mcelhennyi/NXP-HoverGames-2/blob/master/wiki_assets/x11_forwarding.png)
+![](https://github.com/mcelhennyi/NXP-HoverGames-2/blob/master/wiki_assets/x11_forwarding.png)  
+This will allow for the various GUI commands to open up a display via xming
 
 ## Docker
 You will need to follow the install instructions [here](https://docs.docker.com/engine/install/ubuntu/) for the arm64 install of docker.
