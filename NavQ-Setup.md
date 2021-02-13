@@ -18,6 +18,9 @@ Then run the linux dev script:
 ` ./run_dev_linux.sh ~/path/to/git/repo/`  
 
 
-sudo apt-get install python3-apt --reinstall
+sudo update-alternatives --install /usr/bin/python3 python3 /usr/bin/python3.6 1
+sudo -E add-apt-repository -y ppa:george-edison55/cmake-3.14
+sudo -E apt-get update
+sudo apt-get install cmake
 
 
