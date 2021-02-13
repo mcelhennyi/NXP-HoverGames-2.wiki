@@ -17,3 +17,7 @@ Then run the linux dev script:
 `cd ~/path/to/git/repo/`  
 ` ./run_dev_linux.sh ~/path/to/git/repo/`  
 
+
+sudo apt-get install python-apt
+
+
