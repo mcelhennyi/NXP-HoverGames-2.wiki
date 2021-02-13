@@ -1,5 +1,5 @@
 # Install Dependencies
-This guide assumes you have already followed this guide to setup your navq board. Make sure the navq is turned on, and on your network.  
+This guide assumes you have already followed [this](https://nxp.gitbook.io/8mmnavq/getting-started/quickstart)guide to setup your navq board. Make sure the navq is turned on, and on your network.  
 
 If you are connecting from windows, make sure to enable x-server forwarding:
 ![](https://github.com/mcelhennyi/NXP-HoverGames-2/blob/master/wiki_assets/x11_forwarding.png)  
