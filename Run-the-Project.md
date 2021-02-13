@@ -109,4 +109,4 @@ At this point the entire system (minus the AI) has been exercised. See the below
 **Solution:** Restart Sitl, Agent, Controller and base station.
 
 **Issue:** Python scripts error out saying it cannot find a package, and that package is a part of our system, meaning it starts with src....  
-**Solution:** Make sure to export the python path such that it points at the root of the repository: `export PYTHONPATH=$PYTHONPATH:/home/user/hovergames2/code`
+**Solution:** Make sure to export the python path such that it points at the root of the repository: `export PYTHONPATH=$PYTHONPATH:/home/user/hovergames2/code` OR `export PYTHONPATH=$PYTHONPATH:/home/user/hovergames2/code/src/system/controller/gym_scarecrow/`
