@@ -26,5 +26,6 @@ ln user/.local/.../cmake to usr/bin/cmake
 
 re link mavsdk file in project
 
+`mkdir -p /home/user/hovergames2/code/cmake-build-debug`
 run cmake . in project home `cmake -DCMAKE_BUILD_TYPE=Debug -G "CodeBlocks - Unix Makefiles" /home/user/hovergames2/code`
 build `cmake --build /home/user/hovergames2/code/cmake-build-debug --target HoverGames2 -- -j 4`
