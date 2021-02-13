@@ -1,3 +1,5 @@
+*Due to the complexities involved in getting code to build on both x86 and arm, we were unable to complete this portion of the project in time*
+
 # Install Dependencies
 This guide assumes you have already followed [this](https://nxp.gitbook.io/8mmnavq/getting-started/quickstart) guide to setup your navq board. Make sure the navq is turned on, and on your network.  
 
