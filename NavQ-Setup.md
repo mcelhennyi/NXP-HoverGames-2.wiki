@@ -2,3 +2,14 @@
 
 ## Docker
 You will need to follow the install instructions [here](https://docs.docker.com/engine/install/ubuntu/) for the arm64 install of docker.
+
+Then you will want to give the user sudo-less docker access:
+`sudo groupadd docker`
+`sudo usermod -aG docker $USER`
+Then log out and back in.
+
+Then run the linux dev script: 
+`cd ~/path/to/git/repo/`
+` ./run_dev_linux.sh ~/path/to/git/repo/`
+
+9:05 PM.
