@@ -94,7 +94,7 @@ After 2 seconds of `shutdown` being executed, the Agent should begin to return t
 
 At this point the entire system (minus the AI) has been exercised. See the below sections to exercise the AI components. 
 
-# SCAREcrow OpenAI Gym Environment
+# SCAREcrow Gym Environment
 
 ### Install gym-scarecrow
 `pip install -e /home/user/hovergames2/code/src/system/controller/gym_scarecrow/`
