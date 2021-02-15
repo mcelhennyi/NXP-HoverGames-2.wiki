@@ -57,7 +57,10 @@ At this point we can Un-tar the clion, setup the bashrc for our alias, and launc
 4. Exit vi and same the update `:wq <press enter>`
 5. Lastly `source ~/.bashrc` to make the changes take effect. Note that any time the  container is re-built this modification will need to be made to use the alias. Alternatively you can update the dockerfile directly, which will cause a long rebuild.
 
+# SCAREcrow Gym Environment
 
+### Install gym-scarecrow
+`pip install -e /home/user/hovergames2/code/src/system/controller/gym_scarecrow/`
 
 # Next Step
 Now that you're done here, check out our next page [Run the Project](https://github.com/mcelhennyi/NXP-HoverGames-2/wiki/Run-the-Project)
