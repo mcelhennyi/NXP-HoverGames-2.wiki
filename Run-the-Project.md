@@ -94,14 +94,58 @@ After 2 seconds of `shutdown` being executed, the Agent should begin to return t
 
 At this point the entire system (minus the AI) has been exercised. See the below sections to exercise the AI components. 
 
+### Install gym-scarecrow
+`pip install -e /home/user/hovergames2/code/src/system/controller/gym_scarecrow/`
+
+### Simulation Components
+* Blue Circle: UAV Agent
+* Red Circle: Wild Pig Subject
+* Black Square: Projected Area Boundary
+* Objective: Control the blue UAV in a way the spooks the red pigs in a direction opposite of the protected area to prevent any breaches
+
+### Set Game Parameters
+1. In Clion, open the folder structure to `/home/user/hovergames2/code/src/system/controller/gym_scarecrow/gym_scarecrow/`.
+2. Open the file `params.py`. Here is where all parameters are set.
+3. Suggested parameters to experiment with:
+    * Algorithm selection: `ALGORITHM = 'Rules'  # 'Qlearn', 'Human', 'Rules'| Coming Soon: 'DQN', 'PPO'`
+    * Hardware integration: `HARDWARE = True'
+          * CAUTION: make sure all hardware instructions are followed all the way through completing the Agent setup prior
+    * Number of threats in the scene: 
+         * `SUBJECT_COUNT = 100  # pigs`
+    * All pf the boids algorithm parameters:
+         * `SUBJECT_FORCE = 0.5`
+         * `SUBJECT_SPEED = 5`
+         * `SUBJECT_PERCEPTION = 60`
+         * `SPOOK_DISTANCE = 60`
+         * `SPOOK_FORCE = 100`
+
 ### User Emulated Controller
-<TODO: Adam>
+1. In Clion, open the folder structure to `/home/user/hovergames2/code/src/system/controller/gym_scarecrow/gym_scarecrow/`.
+2. Open the file `params.py`.
+3. Modify `ALGORITHM = 'Human'`
+4. Right click on the code, and select run.
+5. Use the arrow keys to control the UAV
+    * Up Arrow Key: forward
+    * Down Arrow Key: backward
+    * Right Arrow Key: right
+    * Left Arrow Key: left
 
 ### Rule Based Controller
-<TODO: Adam>
+1. In Clion, open the folder structure to `/home/user/hovergames2/code/src/system/controller/gym_scarecrow/gym_scarecrow/`.
+2. Open the file `params.py`.
+3. Modify `ALGORITHM = 'Rules'`
+4. Right click on the code, and select run.
+5. Sit back and watch the rules in action.
 
 ### Reinforcement Learning Controller
-<TODO: Adam>
+1. In Clion, open the folder structure to `/home/user/hovergames2/code/src/system/controller/gym_scarecrow/gym_scarecrow/`.
+2. Open the file `params.py`.
+3. Modify `ALGORITHM = 'Qlearn'`
+4. Modify `Train = 'True'`
+    * True: trains a new policy
+    * False: runs an existing policy from the path defined by `PLAY_QTABLE = '20210214-011253/qtable.npy'`
+5. Right click on the code, and select run.
+6. A better interface and explanation of how to construct and/or tune a new reinforcement learning agent
 
 # Common Issues and Solutions
 
